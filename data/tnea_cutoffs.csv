@@ -1,0 +1,64 @@
+college_code,college_name,district,branch,branch_code,category_OC,category_BC,category_BCM,category_MBC,category_SC,category_ST
+1,Anna University - CEG Chennai,Chennai,Computer Science and Engineering,CSE,199.5,199.0,198.5,198.5,196.0,190.0
+1,Anna University - CEG Chennai,Chennai,Electronics and Communication Engineering,ECE,199.0,198.5,198.0,198.0,195.0,188.5
+1,Anna University - CEG Chennai,Chennai,Information Technology,IT,198.5,198.0,197.5,197.5,194.5,188.0
+1,Anna University - CEG Chennai,Chennai,Electrical and Electronics Engineering,EEE,198.0,197.5,197.0,197.0,194.0,187.5
+1,Anna University - CEG Chennai,Chennai,Mechanical Engineering,MECH,197.0,196.5,196.0,195.5,192.0,186.0
+1,Anna University - CEG Chennai,Chennai,Civil Engineering,CIVIL,194.0,193.0,192.5,192.0,188.0,182.0
+2,Anna University - MIT Chennai,Chennai,Computer Science and Engineering,CSE,198.5,198.0,197.5,197.5,194.5,188.0
+2,Anna University - MIT Chennai,Chennai,Information Technology,IT,197.5,197.0,196.5,196.0,193.5,187.0
+2,Anna University - MIT Chennai,Chennai,Electronics and Communication Engineering,ECE,198.0,197.5,197.0,196.5,194.0,187.5
+3,Anna University - ACT Chennai,Chennai,Computer Science and Engineering,CSE,197.5,197.0,196.5,196.0,193.0,186.5
+3,Anna University - ACT Chennai,Chennai,Information Technology,IT,196.5,196.0,195.5,195.0,192.0,185.5
+4,Anna University Regional Campus - Madurai,Madurai,Computer Science and Engineering,CSE,194.0,193.0,192.5,192.0,188.0,181.5
+4,Anna University Regional Campus - Madurai,Madurai,Electronics and Communication Engineering,ECE,193.0,192.0,191.5,191.0,187.0,180.5
+4,Anna University Regional Campus - Madurai,Madurai,Mechanical Engineering,MECH,190.0,189.0,188.0,187.5,184.0,177.0
+4,Anna University Regional Campus - Madurai,Madurai,Civil Engineering,CIVIL,188.0,187.0,186.0,185.0,181.0,174.0
+5,Anna University Regional Campus - Coimbatore,Coimbatore,Computer Science and Engineering,CSE,193.5,192.5,192.0,191.5,187.5,181.0
+5,Anna University Regional Campus - Coimbatore,Coimbatore,Information Technology,IT,192.0,191.0,190.5,190.0,186.5,180.0
+6,Anna University Regional Campus - Tirunelveli,Tirunelveli,Computer Science and Engineering,CSE,192.0,191.0,190.5,190.0,186.0,179.5
+6,Anna University Regional Campus - Tirunelveli,Tirunelveli,Electronics and Communication Engineering,ECE,191.0,190.0,189.5,189.0,185.0,178.5
+7,Thiagarajar College of Engineering,Madurai,Computer Science and Engineering,CSE,196.0,195.0,194.5,194.0,190.5,184.0
+7,Thiagarajar College of Engineering,Madurai,Information Technology,IT,194.5,193.5,193.0,192.5,189.0,182.5
+7,Thiagarajar College of Engineering,Madurai,Electronics and Communication Engineering,ECE,195.0,194.0,193.5,193.0,189.5,183.0
+7,Thiagarajar College of Engineering,Madurai,Mechanical Engineering,MECH,191.0,190.0,189.5,189.0,185.0,178.5
+8,PSG College of Technology,Coimbatore,Computer Science and Engineering,CSE,197.0,196.5,196.0,195.5,192.0,186.0
+8,PSG College of Technology,Coimbatore,Information Technology,IT,195.5,195.0,194.5,194.0,190.0,184.0
+8,PSG College of Technology,Coimbatore,Electronics and Communication Engineering,ECE,196.0,195.5,195.0,194.5,191.0,185.0
+9,SSN College of Engineering,Kanchipuram,Computer Science and Engineering,CSE,197.5,197.0,196.5,196.0,193.0,186.5
+9,SSN College of Engineering,Kanchipuram,Information Technology,IT,196.0,195.5,195.0,194.5,191.0,185.0
+10,Velammal Engineering College,Chennai,Computer Science and Engineering,CSE,191.0,190.0,189.0,188.5,185.0,178.0
+10,Velammal Engineering College,Chennai,Information Technology,IT,189.0,188.0,187.0,186.5,183.0,176.0
+11,KLN College of Engineering,Sivaganga,Computer Science and Engineering,CSE,185.0,184.0,183.0,182.5,178.0,170.0
+11,KLN College of Engineering,Sivaganga,Information Technology,IT,182.0,181.0,180.0,179.5,175.0,167.0
+11,KLN College of Engineering,Sivaganga,Electronics and Communication Engineering,ECE,184.0,183.0,182.0,181.5,177.0,169.0
+11,KLN College of Engineering,Sivaganga,Mechanical Engineering,MECH,180.0,179.0,178.0,177.0,173.0,165.0
+12,Mepco Schlenk Engineering College,Virudhunagar,Computer Science and Engineering,CSE,193.0,192.0,191.0,190.5,186.5,180.0
+12,Mepco Schlenk Engineering College,Virudhunagar,Information Technology,IT,191.0,190.0,189.0,188.5,184.5,178.0
+12,Mepco Schlenk Engineering College,Virudhunagar,Electronics and Communication Engineering,ECE,192.0,191.0,190.0,189.5,185.5,179.0
+13,Government College of Engineering - Salem,Salem,Computer Science and Engineering,CSE,189.0,188.0,187.0,186.5,182.5,175.0
+13,Government College of Engineering - Salem,Salem,Mechanical Engineering,MECH,184.0,183.0,182.0,181.0,177.0,169.5
+14,Government College of Engineering - Tirunelveli,Tirunelveli,Computer Science and Engineering,CSE,188.0,187.0,186.0,185.5,181.5,174.0
+14,Government College of Engineering - Tirunelveli,Tirunelveli,Civil Engineering,CIVIL,181.0,180.0,179.0,178.0,174.0,166.5
+15,Government College of Engineering - Bargur,Krishnagiri,Computer Science and Engineering,CSE,186.0,185.0,184.0,183.5,179.5,172.0
+16,Coimbatore Institute of Technology,Coimbatore,Computer Science and Engineering,CSE,195.0,194.0,193.5,193.0,189.5,183.0
+16,Coimbatore Institute of Technology,Coimbatore,Information Technology,IT,193.5,192.5,192.0,191.5,188.0,181.5
+17,Kongu Engineering College,Erode,Computer Science and Engineering,CSE,189.5,188.5,187.5,187.0,183.0,176.0
+17,Kongu Engineering College,Erode,Information Technology,IT,187.5,186.5,185.5,185.0,181.0,174.0
+18,Bannari Amman Institute of Technology,Erode,Computer Science and Engineering,CSE,188.0,187.0,186.0,185.5,181.5,174.5
+19,Sona College of Technology,Salem,Computer Science and Engineering,CSE,186.5,185.5,184.5,184.0,180.0,173.0
+20,KCG College of Technology,Chennai,Computer Science and Engineering,CSE,184.5,183.5,182.5,182.0,178.0,170.5
+21,RMK Engineering College,Tiruvallur,Computer Science and Engineering,CSE,187.0,186.0,185.0,184.5,180.5,173.5
+22,Sri Sairam Engineering College,Chennai,Computer Science and Engineering,CSE,183.0,182.0,181.0,180.5,176.5,169.0
+23,Easwari Engineering College,Chennai,Computer Science and Engineering,CSE,181.0,180.0,179.0,178.5,174.5,167.0
+24,National Engineering College,Kovilpatti,Computer Science and Engineering,CSE,180.0,179.0,178.0,177.5,173.5,166.0
+25,Francis Xavier Engineering College,Tirunelveli,Computer Science and Engineering,CSE,168.0,166.0,165.0,164.0,158.0,150.0
+25,Francis Xavier Engineering College,Tirunelveli,Information Technology,IT,162.0,160.0,159.0,158.0,153.0,145.0
+26,Syed Ammal Engineering College,Ramanathapuram,Computer Science and Engineering,CSE,162.0,159.0,158.0,157.0,150.0,142.0
+26,Syed Ammal Engineering College,Ramanathapuram,Electronics and Communication Engineering,ECE,158.0,155.0,154.0,153.0,146.0,138.0
+27,Mohamed Sathak Engineering College,Ramanathapuram,Computer Science and Engineering,CSE,158.0,155.0,154.0,153.0,146.0,138.0
+28,Latha Mathavan Engineering College,Madurai,Computer Science and Engineering,CSE,154.0,151.0,150.0,149.0,142.0,134.0
+28,Latha Mathavan Engineering College,Madurai,Electronics and Communication Engineering,ECE,150.0,147.0,146.0,145.0,138.0,130.0
+29,Pandian Saraswathi Yadav Engineering College,Sivaganga,Computer Science and Engineering,CSE,150.0,147.0,146.0,145.0,138.0,130.0
+30,Solamalai College of Engineering,Madurai,Computer Science and Engineering,CSE,145.0,142.0,141.0,140.0,133.0,125.0
+30,Solamalai College of Engineering,Madurai,Mechanical Engineering,MECH,138.0,135.0,134.0,133.0,126.0,118.0

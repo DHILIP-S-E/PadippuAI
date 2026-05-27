@@ -1,0 +1,135 @@
+{
+  "pathways": {
+    "CSE": {
+      "core_roles": [
+        "Software Engineer",
+        "Data Engineer",
+        "ML Engineer",
+        "Cloud Engineer (AWS / Azure / GCP)",
+        "Cybersecurity Analyst",
+        "DevOps / SRE"
+      ],
+      "higher_studies": {
+        "in_india": ["M.Tech CSE (GATE)", "M.E. Data Science", "MS at IISc / IITs"],
+        "abroad": ["MS CS in US / Germany / Canada (GRE + TOEFL/IELTS)"],
+        "mba_route": "CAT / GMAT → IIM / ISB after 2-3 yr work"
+      },
+      "government_exams": [
+        "ISRO Scientist 'SC'",
+        "DRDO RAC Scientist 'B'",
+        "BARC OCES/DGFS",
+        "UPSC IES (IT discipline)",
+        "Banking IT Officer (IBPS SO)"
+      ],
+      "entrepreneurship": "SaaS, AI startups, fintech, agritech — typical Madurai-launched: Zoho-style ARR plays."
+    },
+    "IT": {
+      "core_roles": [
+        "Software Developer",
+        "Full-Stack Engineer",
+        "QA / SDET",
+        "Cloud Support Engineer",
+        "Data Analyst"
+      ],
+      "higher_studies": {
+        "in_india": ["M.Tech IT (GATE)", "M.E. Software Engineering"],
+        "abroad": ["MS IT / Information Systems abroad"],
+        "mba_route": "CAT / MAT → IT Product Management"
+      },
+      "government_exams": [
+        "ISRO Scientist 'SC'",
+        "Banking IT Officer (IBPS SO)",
+        "Railway Recruitment IT roles"
+      ],
+      "entrepreneurship": "Web/mobile app studios, e-commerce, SaaS."
+    },
+    "ECE": {
+      "core_roles": [
+        "VLSI Design Engineer",
+        "Embedded Engineer",
+        "RF / Communications Engineer",
+        "IoT Engineer",
+        "Software Engineer (cross-over)"
+      ],
+      "higher_studies": {
+        "in_india": ["M.Tech VLSI (GATE)", "M.E. Communication Systems", "MS at IISc"],
+        "abroad": ["MS ECE / EE abroad"],
+        "mba_route": "CAT → IIM / SP Jain"
+      },
+      "government_exams": [
+        "ISRO Scientist 'SC' Electronics",
+        "DRDO RAC Scientist 'B' ECE",
+        "BSNL JTO",
+        "UPSC IES (E&T)",
+        "BEL / HAL / NTPC GET"
+      ],
+      "entrepreneurship": "Hardware startups, drones, AgriTech sensors, IoT."
+    },
+    "EEE": {
+      "core_roles": [
+        "Power Systems Engineer",
+        "Control & Automation Engineer",
+        "Electrical Design Engineer",
+        "Software Engineer (cross-over)",
+        "Renewable Energy Engineer"
+      ],
+      "higher_studies": {
+        "in_india": ["M.Tech Power Systems (GATE)", "M.E. Power Electronics", "M.Tech Energy at IIT"],
+        "abroad": ["MS EE abroad — power / control specialization"],
+        "mba_route": "CAT — energy management at IIM-A / ISB"
+      },
+      "government_exams": [
+        "TANGEDCO AE",
+        "BHEL / NTPC / NHPC / Power Grid GET",
+        "Railway JE Electrical",
+        "UPSC IES (Electrical)",
+        "DRDO RAC"
+      ],
+      "entrepreneurship": "Solar EPC, EV charging infrastructure, energy audit consultancy."
+    },
+    "MECH": {
+      "core_roles": [
+        "Design Engineer (CAD / CAE)",
+        "Manufacturing / Production Engineer",
+        "Automotive Engineer",
+        "HVAC / Thermal Engineer",
+        "Quality Engineer"
+      ],
+      "higher_studies": {
+        "in_india": ["M.Tech Thermal (GATE)", "M.E. Design Engineering", "M.Tech Robotics IIT"],
+        "abroad": ["MS Mechanical Engg abroad", "MS Aerospace abroad"],
+        "mba_route": "CAT → Operations / Supply Chain at IIM"
+      },
+      "government_exams": [
+        "TNPSC AE Mechanical",
+        "ISRO Scientist 'SC' Mechanical",
+        "BHEL / NTPC / IOCL / GAIL / HPCL GET",
+        "Railway JE / SSE Mechanical",
+        "UPSC IES (Mechanical)"
+      ],
+      "entrepreneurship": "Job-shop manufacturing, 3D printing services, agri-machinery."
+    },
+    "CIVIL": {
+      "core_roles": [
+        "Site / Project Engineer",
+        "Structural Engineer",
+        "Transportation Engineer",
+        "Geotechnical Engineer",
+        "Construction Management"
+      ],
+      "higher_studies": {
+        "in_india": ["M.Tech Structural (GATE)", "M.E. Transportation", "M.Tech Geotech IIT"],
+        "abroad": ["MS Civil / Construction Mgmt abroad"],
+        "mba_route": "CAT → Real-estate / Infra at IIM"
+      },
+      "government_exams": [
+        "TNPSC AE Civil",
+        "Highways Department AE",
+        "PWD Tamil Nadu",
+        "Railway JE Civil",
+        "UPSC IES (Civil)"
+      ],
+      "entrepreneurship": "Building contracting, design consultancies, green building consulting."
+    }
+  }
+}

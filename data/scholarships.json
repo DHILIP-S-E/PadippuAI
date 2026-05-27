@@ -1,0 +1,161 @@
+{
+  "schemes": [
+    {
+      "id": "PMS-BC",
+      "name": "Post-Matric Scholarship for BC / MBC / DNC",
+      "authority": "Ministry of Social Justice, Govt of India (via NSP)",
+      "amount_inr_per_year": 48000,
+      "eligibility": {
+        "categories": ["BC", "MBC", "BCM", "DNC"],
+        "max_family_income_inr": 250000,
+        "min_marks_percent": 50,
+        "course_level": ["UG", "PG", "Diploma"]
+      },
+      "deadline_mmdd": "08-31",
+      "url": "https://scholarships.gov.in",
+      "documents": ["Income certificate", "Caste certificate", "Aadhaar", "Mark sheet", "Bank passbook"]
+    },
+    {
+      "id": "PMS-SC",
+      "name": "Post-Matric Scholarship for SC",
+      "authority": "Ministry of Social Justice (via NSP)",
+      "amount_inr_per_year": 60000,
+      "eligibility": {
+        "categories": ["SC"],
+        "max_family_income_inr": 250000,
+        "min_marks_percent": 50,
+        "course_level": ["UG", "PG", "Diploma"]
+      },
+      "deadline_mmdd": "10-31",
+      "url": "https://scholarships.gov.in",
+      "documents": ["Income certificate", "SC caste certificate", "Aadhaar", "Mark sheet", "Bank passbook linked Aadhaar"]
+    },
+    {
+      "id": "PMS-ST",
+      "name": "Post-Matric Scholarship for ST",
+      "authority": "Ministry of Tribal Affairs (via NSP)",
+      "amount_inr_per_year": 60000,
+      "eligibility": {
+        "categories": ["ST"],
+        "max_family_income_inr": 250000,
+        "min_marks_percent": 50,
+        "course_level": ["UG", "PG", "Diploma"]
+      },
+      "deadline_mmdd": "10-31",
+      "url": "https://scholarships.gov.in",
+      "documents": ["Income certificate", "ST caste certificate", "Aadhaar", "Mark sheet"]
+    },
+    {
+      "id": "AICTE-PRAGATI",
+      "name": "AICTE Pragati Scholarship for Girls",
+      "authority": "AICTE",
+      "amount_inr_per_year": 50000,
+      "eligibility": {
+        "gender": "F",
+        "max_family_income_inr": 800000,
+        "min_marks_percent": 60,
+        "course_level": ["UG", "Diploma"],
+        "course_in_aicte_approved": true,
+        "notes": "Only 2 daughters per family"
+      },
+      "deadline_mmdd": "06-15",
+      "url": "https://scholarships.gov.in",
+      "documents": ["Income certificate", "Aadhaar", "Mark sheet", "AICTE college admission letter"]
+    },
+    {
+      "id": "AICTE-SAKSHAM",
+      "name": "AICTE Saksham Scholarship for Differently-Abled",
+      "authority": "AICTE",
+      "amount_inr_per_year": 50000,
+      "eligibility": {
+        "disability_percent_min": 40,
+        "max_family_income_inr": 800000,
+        "min_marks_percent": 50,
+        "course_level": ["UG", "Diploma"],
+        "course_in_aicte_approved": true
+      },
+      "deadline_mmdd": "06-15",
+      "url": "https://scholarships.gov.in",
+      "documents": ["Disability certificate", "Income certificate", "Aadhaar", "Mark sheet"]
+    },
+    {
+      "id": "TN-FREE-EDU-FIRST-GRAD",
+      "name": "Tamil Nadu First Graduate Scheme (Full Tuition Waiver)",
+      "authority": "Govt of Tamil Nadu",
+      "amount_inr_per_year": 0,
+      "fee_waiver": "full_tuition",
+      "eligibility": {
+        "first_graduate_in_family": true,
+        "max_family_income_inr": 800000,
+        "domicile": "TN",
+        "course_level": ["UG", "Diploma"]
+      },
+      "deadline_mmdd": "07-31",
+      "url": "https://www.tn.gov.in",
+      "documents": ["First graduate certificate (Tahsildar)", "Income certificate", "Domicile certificate", "TNEA allotment letter"]
+    },
+    {
+      "id": "TN-NTGS",
+      "name": "TN Chief Minister Special Cell - Minority Welfare",
+      "authority": "Minorities Welfare Dept, TN",
+      "amount_inr_per_year": 30000,
+      "eligibility": {
+        "categories": ["BCM"],
+        "religion_minority": true,
+        "max_family_income_inr": 200000,
+        "min_marks_percent": 50,
+        "domicile": "TN",
+        "course_level": ["UG", "PG"]
+      },
+      "deadline_mmdd": "09-30",
+      "url": "https://tnminoritieswelfare.tn.gov.in",
+      "documents": ["Community certificate (BCM)", "Income certificate", "Domicile", "Mark sheet"]
+    },
+    {
+      "id": "INSPIRE-SHE",
+      "name": "INSPIRE Scholarship for Higher Education (Science)",
+      "authority": "Dept of Science & Technology, Govt of India",
+      "amount_inr_per_year": 80000,
+      "eligibility": {
+        "min_marks_percent": 90,
+        "top_1_percent_in_class_12_board": true,
+        "course_level": ["UG"],
+        "stream": "natural_sciences"
+      },
+      "deadline_mmdd": "07-31",
+      "url": "https://online-inspire.gov.in",
+      "documents": ["Class 12 mark sheet", "Top 1% certificate from board", "Aadhaar", "Bank passbook"]
+    },
+    {
+      "id": "PM-VIDYALAKSHMI",
+      "name": "PM Vidyalakshmi - Education Loan Interest Subsidy",
+      "authority": "Ministry of Education",
+      "amount_inr_per_year": null,
+      "loan_subsidy": "3_percent_interest_during_moratorium",
+      "eligibility": {
+        "max_family_income_inr": 800000,
+        "course_level": ["UG", "PG"],
+        "institute_in_nirf_top_860": true
+      },
+      "deadline_mmdd": "rolling",
+      "url": "https://www.vidyalakshmi.co.in",
+      "documents": ["Admission letter", "Income certificate", "Aadhaar", "PAN"]
+    },
+    {
+      "id": "MOMA-MAULANA",
+      "name": "Maulana Azad National Scholarship (Minority Girls)",
+      "authority": "Ministry of Minority Affairs",
+      "amount_inr_per_year": 25000,
+      "eligibility": {
+        "gender": "F",
+        "religion_minority": true,
+        "max_family_income_inr": 250000,
+        "min_marks_percent": 55,
+        "course_level": ["UG", "PG"]
+      },
+      "deadline_mmdd": "10-31",
+      "url": "https://scholarships.gov.in",
+      "documents": ["Income certificate", "Community certificate", "Mark sheet", "Aadhaar"]
+    }
+  ]
+}

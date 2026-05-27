@@ -1,0 +1,31 @@
+college_code,district,latitude,longitude,nearest_railway,bus_route
+1,Chennai,13.0108,80.2350,Chennai Egmore,Guindy MTC routes
+2,Chennai,13.0067,80.2419,Chennai Beach,Velachery MTC routes
+3,Chennai,13.0500,80.1990,Tambaram,Tambaram MTC routes
+4,Madurai,9.9252,78.1198,Madurai Junction,Madurai TNSTC routes
+5,Coimbatore,11.0168,76.9558,Coimbatore Junction,Coimbatore TNSTC routes
+6,Tirunelveli,8.7139,77.7567,Tirunelveli Junction,Tirunelveli TNSTC routes
+7,Madurai,9.8856,78.0810,Madurai Junction,Thiruparankundram MTC routes
+8,Coimbatore,11.0240,76.9636,Coimbatore Junction,Peelamedu local routes
+9,Kanchipuram,12.7521,80.1969,Kalavakkam halt,Kanchipuram-OMR routes
+10,Chennai,13.1280,80.1568,Ambattur,Ambattur MTC routes
+11,Sivaganga,9.8716,78.4895,Sivaganga Junction,Pottapalayam routes
+12,Virudhunagar,9.5814,77.8330,Sivakasi,Mepco campus bus
+13,Salem,11.6643,78.1460,Salem Junction,Salem TNSTC routes
+14,Tirunelveli,8.7264,77.6917,Tirunelveli Junction,Tirunelveli TNSTC routes
+15,Krishnagiri,12.5266,78.2151,Bargur halt,Krishnagiri TNSTC routes
+16,Coimbatore,11.0297,76.9722,Coimbatore Junction,Civil Aerodrome routes
+17,Erode,11.2746,77.6072,Perundurai,Perundurai TNSTC routes
+18,Erode,11.5645,77.6038,Sathyamangalam,Sathyamangalam routes
+19,Salem,11.7268,78.2089,Salem Junction,Salem TNSTC routes
+20,Chennai,12.9659,80.1851,Tambaram,Karapakkam MTC routes
+21,Tiruvallur,13.1186,80.0218,Avadi,RSM Nagar MTC routes
+22,Chennai,12.9678,80.0421,Tambaram,West Tambaram MTC routes
+23,Chennai,13.0319,80.2030,Tambaram,Ramapuram MTC routes
+24,Kovilpatti,9.1772,77.8676,Kovilpatti,Kovilpatti TNSTC routes
+25,Tirunelveli,8.7139,77.7567,Tirunelveli Junction,Tirunelveli TNSTC routes
+26,Ramanathapuram,9.3713,78.8307,Ramanathapuram,Ramnad TNSTC routes
+27,Ramanathapuram,9.3667,78.8333,Ramanathapuram,Ramnad TNSTC routes
+28,Madurai,9.9410,78.1690,Madurai Junction,Kidaripatti routes
+29,Sivaganga,9.8439,78.4823,Sivaganga,Sivaganga TNSTC routes
+30,Madurai,9.9252,78.1198,Madurai Junction,Madurai TNSTC routes
